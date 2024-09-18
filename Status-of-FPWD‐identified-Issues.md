@@ -1,6 +1,6 @@
 This is a tracking list of issues the WG labeled as critical open issues during the FPWD process that must be formally addressed before publication of a Candidate Recommendation.
 
-| Issue                                                                                    | [Stage](https://github.com/w3c-fedid/Administration/blob/main/proposals-CG-WG.md) | Action / Meeting | 
+| Issue                                                                                    | [Stage](https://github.com/w3c-fedid/Administration/blob/main/proposals-CG-WG.md) | Proposal | 
 |------------------------------------------------------------------------------------------|:-----:|-------------------------| 
 | Issue 428: [Enforce CORS on the Identity Assertions endpoint](https://github.com/w3c-fedid/FedCM/issues/428) | 2 | See [PR 547](https://github.com/w3c-fedid/FedCM/pull/547) |
 | Issue 537: [Allow setting IDP login status from same-site subresources](https://github.com/w3c-fedid/FedCM/issues/537) | 2 | See [PR 538](https://github.com/w3c-fedid/FedCM/pull/538) |
