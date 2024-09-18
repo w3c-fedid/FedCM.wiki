@@ -17,8 +17,8 @@ This is a tracking list of issues the WG labeled as critical open issues during 
 | Issue 517: [Allow user agents to use "Connected Accounts Set" with flexibility](https://github.com/w3c-fedid/FedCM/issues/517) | 2? | [3PC Relaxation](https://github.com/w3c-fedid/FedCM/pull/523) |
 | Issue 352: [Share performance measurement with IDP](https://github.com/w3c-fedid/FedCM/issues/352) | 2? | [Metrics API](https://github.com/w3c-fedid/FedCM/issues/352#issue-1386737182) |
 | Issue 407: [[Context API] - Authz / relation to ability to specify scope](https://github.com/w3c-fedid/FedCM/issues/407) | 2? | duplicate of [this](https://github.com/w3c-fedid/custom-requests/issues/1)? |
-| Issue 240: [Users can’t use IdPs outside of the ones enumerated by RPs — IdP Registration](https://github.com/w3c-fedid/idp-registration/issues/2) | 1 |                         |
-| Issue 441: [The IDP has to support additional infrastructure to support FedCM – Lightweight](https://github.com/w3c-fedid/FedCM/issues/441) | 1 | [Lightweight API](https://github.com/fedidcg/LightweightFedCM) |
+| Issue 240: [Users can’t use IdPs outside of the ones enumerated by RPs](https://github.com/w3c-fedid/idp-registration/issues/2) | 1 | [IdP Registration API](https://github.com/w3c-fedid/idp-registration)|
+| Issue 441: [The IDP has to support additional infrastructure to support FedCM](https://github.com/w3c-fedid/FedCM/issues/441) | 1 | [Lightweight API](https://github.com/fedidcg/LightweightFedCM) |
 | Issue 317: [concerns about email in Accounts List](https://github.com/w3c-fedid/FedCM/issues/317) | 1? | Proposal to move to Stage 1 |
 | Issue 320: [Why Sec-FedCM-CSRF and not Sec-Fetch-Mode](https://github.com/w3c-fedid/FedCM/issues/320) | 0 |  |
 | Issue 578: [Allow IdPs to return JSON objects rather than Strings back to RPs](https://github.com/w3c-fedid/FedCM/issues/578) | 0 |  |
