@@ -4,22 +4,22 @@ This is a tracking list of issues the WG labeled as critical open issues during 
 |------------------------------------------------------------------------------------------|:-----:|-------------------------| 
 | Issue 428: [Enforce CORS on the Identity Assertions endpoint](https://github.com/w3c-fedid/FedCM/issues/428) | 2 | See [PR 547](https://github.com/w3c-fedid/FedCM/pull/547) |
 | Issue 537: [Allow setting IDP login status from same-site subresources](https://github.com/w3c-fedid/FedCM/issues/537) | 2 | See [PR 538](https://github.com/w3c-fedid/FedCM/pull/538) |
-| Issue 442: [A not-yet logged in IDP has no route to success with this flow – Active Mode](https://github.com/w3c-fedid/FedCM/issues/442) | 1 > 2? | Proposing to Advance to Stage 2 |
-| Issue 555: [Allow IdPs to continue and finish the request in a popup window – Continuation API](https://github.com/w3c-fedid/FedCM/issues/555) | 1 > 2? | Proposing to Advance to Stage 2 |
-| Issue 511: [Allow signing in to additional account(s)](https://github.com/w3c-fedid/FedCM/issues/511) | 1 > 2? | Proposing to advance to Stage 2 |
-| Issue 553: [Allowing IDPs to expose different account lists in different contexts](https://github.com/w3c-fedid/FedCM/issues/553) | 1 > 2 |  |
-| Issue 552: [Allow IDPs to use multiple config files within an eTLD+1](https://github.com/w3c-fedid/FedCM/issues/552) | 1 > 2? | Proposing to advance to Stage 2 |
-| Issue 488: [Users may be confused after showing intent to sign in but the sign-in is failed](https://github.com/w3c-fedid/FedCM/issues/488) | 1 > 2? |  Proposing to Advance to Stage 2 |
-| Issue 319: [Allow multiple IDPs to be used](https://github.com/w3c-fedid/FedCM/issues/319) | 1 > 2? |  |
-| Issue 467: [Use cases for Cross-Site Cookie Access through Storage Access API after FedCM grant? – SAA Auto-grant](https://github.com/w3c-fedid/FedCM/issues/467) | 1 > 2? | Proposing to Advance to Stage 2 |
-| Issue 517: [Allow user agents to use "Connected Accounts Set" with flexibility](https://github.com/w3c-fedid/FedCM/issues/517) | 1 > 2? | Proposing to Advance to Stage 2 |
-| Issue 352: [Share performance measurement with IDP](https://github.com/w3c-fedid/FedCM/issues/352) | 1 > 2? | Proposing to advance to Stage 2|
-| Issue 407: [[Context API] - Authz / relation to ability to specify scope](https://github.com/w3c-fedid/FedCM/issues/407) | 1 > 2? | Proposing to Advance to Stage 2 |
+| Issue 442: [A not-yet logged in IDP has no route to success with this flow – Active Mode](https://github.com/w3c-fedid/FedCM/issues/442) | 2? | Proposing to Advance to Stage 2 |
+| Issue 555: [Allow IdPs to continue and finish the request in a popup window – Continuation API](https://github.com/w3c-fedid/FedCM/issues/555) | 2? | Proposing to Advance to Stage 2 |
+| Issue 556: [Passing arbitrary parameters to the ID assertion endpoint](https://github.com/w3c-fedid/FedCM/issues/556) | 2? |  |
+| Issue 511: [Allow signing in to additional account(s)](https://github.com/w3c-fedid/FedCM/issues/511) | 2? | Proposing to advance to Stage 2 |
+| Issue 553: [Allowing IDPs to expose different account lists in different contexts](https://github.com/w3c-fedid/FedCM/issues/553) | 2? |  |
+| Issue 552: [Allow IDPs to use multiple config files within an eTLD+1](https://github.com/w3c-fedid/FedCM/issues/552) | 2? | Proposing to advance to Stage 2 |
+| Issue 488: [Users may be confused after showing intent to sign in but the sign-in is failed](https://github.com/w3c-fedid/FedCM/issues/488) | 2? |  Proposing to Advance to Stage 2 |
+| Issue 319: [Allow multiple IDPs to be used](https://github.com/w3c-fedid/FedCM/issues/319) | 2? |  |
+| Issue 467: [Use cases for Cross-Site Cookie Access through Storage Access API after FedCM grant? – SAA Auto-grant](https://github.com/w3c-fedid/FedCM/issues/467) | 2? | Proposing to Advance to Stage 2 |
+| Issue 517: [Allow user agents to use "Connected Accounts Set" with flexibility](https://github.com/w3c-fedid/FedCM/issues/517) | 2? | Proposing to Advance to Stage 2 |
+| Issue 352: [Share performance measurement with IDP](https://github.com/w3c-fedid/FedCM/issues/352) | 2? | Proposing to advance to Stage 2|
+| Issue 407: [[Context API] - Authz / relation to ability to specify scope](https://github.com/w3c-fedid/FedCM/issues/407) | 2? | Proposing to Advance to Stage 2 |
 | Issue 240: [Users can’t use IdPs outside of the ones enumerated by RPs — IdP Registration](https://github.com/w3c-fedid/idp-registration/issues/2) | 1 |                         |
 | Issue 441: [The IDP has to support additional infrastructure to support FedCM – Lightweight](https://github.com/w3c-fedid/FedCM/issues/441) | 1 |  |
 | Issue 320: [Why Sec-FedCM-CSRF and not Sec-Fetch-Mode](https://github.com/w3c-fedid/FedCM/issues/320) | 0 |  |
 | Issue 317: [concerns about email in Accounts List](https://github.com/w3c-fedid/FedCM/issues/317) | 0 | Proposal to move to Stage 1 |
-| Issue 556: [Passing arbitrary parameters to the ID assertion endpoint](https://github.com/w3c-fedid/FedCM/issues/556) | 0 |  |
 | Issue 559: [Allow RPs to selectively request attributes of the user’s profile](https://github.com/w3c-fedid/FedCM/issues/559) | 0 |  |
 | Issue 578: [Allow IdPs to return JSON objects rather than Strings back to RPs](https://github.com/w3c-fedid/FedCM/issues/578) | 0 |  |
 | Issue 585: [Allow IdP registration and RPs to match on a "type" – IdP Registration](https://github.com/w3c-fedid/FedCM/issues/585) | 0 |  |
