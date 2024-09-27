@@ -4,16 +4,16 @@ This is a tracking list of issues the WG labeled as critical open issues during 
 |------------------------------------------------------------------------------------------|:-----:|-------------------------| 
 | Issue 428: [Enforce CORS on the Identity Assertions endpoint](https://github.com/w3c-fedid/FedCM/issues/428) | 2 | See [PR 547](https://github.com/w3c-fedid/FedCM/pull/547) |
 | Issue 537: [Allow setting IDP login status from same-site subresources](https://github.com/w3c-fedid/FedCM/issues/537) | 2 | See [PR 538](https://github.com/w3c-fedid/FedCM/pull/538) |
-| Issue 442: [A not-yet logged in IDP has no route to success with this flow – Active Mode](https://github.com/w3c-fedid/FedCM/issues/442) | 2? | [Mode API](https://github.com/w3c-fedid/active-mode/blob/main/README.md) |
-| Issue 555: [Allow IdPs to continue and finish the request in a popup window – Continuation API](https://github.com/w3c-fedid/FedCM/issues/555) | 2? | [Continuation API](https://github.com/w3c-fedid/custom-requests/issues/1) |
+| Issue 442: [A not-yet logged in IDP has no route to success with this flow – Active Mode](https://github.com/w3c-fedid/FedCM/issues/442) | 2 | [Active Mode API](https://github.com/w3c-fedid/active-mode/blob/main/README.md) |
+| Issue 555: [Allow IdPs to continue and finish the request in a popup window – Continuation API](https://github.com/w3c-fedid/FedCM/issues/555) | 2 | [Continuation API](https://github.com/w3c-fedid/custom-requests/issues/1) |
 | Issue 556: [Passing arbitrary parameters to the ID assertion endpoint](https://github.com/w3c-fedid/FedCM/issues/556) | 2? | [Params API](https://github.com/w3c-fedid/custom-requests/issues/2) |
 | Issue 559: [Allow RPs to selectively request attributes of the user’s profile](https://github.com/w3c-fedid/FedCM/issues/559) | 2? | [Fields API](https://github.com/w3c-fedid/custom-requests/issues/4) |
 | Issue 511: [Allow signing in to additional account(s)](https://github.com/w3c-fedid/FedCM/issues/511) | 2? | [Add Account API](https://github.com/w3c-fedid/active-mode/issues/3) |
-| Issue 553: [Allowing IDPs to expose different account lists in different contexts](https://github.com/w3c-fedid/FedCM/issues/553) | 2? | [Account Labels API](https://github.com/w3c-fedid/FedCM/issues/553) |
-| Issue 552: [Allow IDPs to use multiple config files within an eTLD+1](https://github.com/w3c-fedid/FedCM/issues/552) | 2? | [Multiple configURLs API](https://github.com/w3c-fedid/FedCM/issues/552) |
+| Issue 553: [Allowing IDPs to expose different account lists in different contexts](https://github.com/w3c-fedid/FedCM/issues/553) | 2 | [Account Labels API](https://github.com/w3c-fedid/FedCM/issues/553) |
+| Issue 552: [Allow IDPs to use multiple config files within an eTLD+1](https://github.com/w3c-fedid/FedCM/issues/552) | 2 | [Multiple configURLs API](https://github.com/w3c-fedid/FedCM/issues/552) |
 | Issue 488: [Users may be confused after showing intent to sign in but the sign-in is failed](https://github.com/w3c-fedid/FedCM/issues/488) | 2? |  [Error API](https://github.com/w3c-fedid/FedCM/pull/498) |
-| Issue 319: [Allow multiple IDPs to be used](https://github.com/w3c-fedid/FedCM/issues/319) | 2? | [Multi-IdP API](https://github.com/w3c-fedid/multi-idp) |
-| Issue 467: [Use cases for Cross-Site Cookie Access through Storage Access API after FedCM grant? – SAA Auto-grant](https://github.com/w3c-fedid/FedCM/issues/467) | 2? | [Storage Access API Auto-grant](https://github.com/explainers-by-googlers/storage-access-for-fedcm) |
+| Issue 319: [Allow multiple IDPs to be used](https://github.com/w3c-fedid/FedCM/issues/319) | 2 | [Multi-IdP API](https://github.com/w3c-fedid/multi-idp) |
+| Issue 467: [Use cases for Cross-Site Cookie Access through Storage Access API after FedCM grant? – SAA Auto-grant](https://github.com/w3c-fedid/FedCM/issues/467) | 2 | [Storage Access API Auto-grant](https://github.com/explainers-by-googlers/storage-access-for-fedcm) |
 | Issue 517: [Allow user agents to use "Connected Accounts Set" with flexibility](https://github.com/w3c-fedid/FedCM/issues/517) | 2? | [3PC Relaxation](https://github.com/w3c-fedid/FedCM/pull/523) |
 | Issue 352: [Share performance measurement with IDP](https://github.com/w3c-fedid/FedCM/issues/352) | 2? | [Metrics API](https://github.com/w3c-fedid/FedCM/issues/352#issue-1386737182) |
 | Issue 407: [[Context API] - Authz / relation to ability to specify scope](https://github.com/w3c-fedid/FedCM/issues/407) | 2? | duplicate of [this](https://github.com/w3c-fedid/custom-requests/issues/1)? |
