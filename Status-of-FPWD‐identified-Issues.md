@@ -7,7 +7,7 @@ This is a tracking list of issues the WG labeled as critical open issues during 
 | Issue 442: [A not-yet logged in IDP has no route to success with this flow – Active Mode](https://github.com/w3c-fedid/FedCM/issues/442) | 2 | [Active Mode API](https://github.com/w3c-fedid/active-mode/blob/main/README.md) |
 | Issue 555: [Allow IdPs to continue and finish the request in a popup window – Continuation API](https://github.com/w3c-fedid/FedCM/issues/555) | 2 | [Continuation API](https://github.com/w3c-fedid/custom-requests/issues/1) |
 | Issue 556: [Passing arbitrary parameters to the ID assertion endpoint](https://github.com/w3c-fedid/FedCM/issues/556) | 2 | [Params API](https://github.com/w3c-fedid/custom-requests/issues/2) |
-| Issue 559: [Allow RPs to selectively request attributes of the user’s profile](https://github.com/w3c-fedid/FedCM/issues/559) | 2 | [Fields API](https://github.com/w3c-fedid/custom-requests/issues/4) |
+| Issue 559: [Allow RPs to selectively request attributes of the user’s profile](https://github.com/w3c-fedid/FedCM/issues/559) | 2 | [Fields API](https://github.com/w3c-fedid/FedCM/pull/668) |
 | Issue 511: [Allow signing in to additional account(s)](https://github.com/w3c-fedid/FedCM/issues/511) | 2 | [Add Account API](https://github.com/w3c-fedid/active-mode/issues/3) |
 | Issue 553: [Allowing IDPs to expose different account lists in different contexts](https://github.com/w3c-fedid/FedCM/issues/553) | 2 | [Account Labels API](https://github.com/w3c-fedid/FedCM/issues/553) |
 | Issue 552: [Allow IDPs to use multiple config files within an eTLD+1](https://github.com/w3c-fedid/FedCM/issues/552) | 2 | [Multiple configURLs API](https://github.com/w3c-fedid/FedCM/pull/667) |
