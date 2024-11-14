@@ -9,7 +9,7 @@ This is a tracking list of issues the WG labeled as critical open issues during 
 | Issue 556: [Passing arbitrary parameters to the ID assertion endpoint](https://github.com/w3c-fedid/FedCM/issues/556) | 2 | [Params API](https://github.com/w3c-fedid/custom-requests/issues/2) |
 | Issue 559: [Allow RPs to selectively request attributes of the user’s profile](https://github.com/w3c-fedid/FedCM/issues/559) | 2 | [Fields API](https://github.com/w3c-fedid/FedCM/pull/668) |
 | Issue 511: [Allow signing in to additional account(s)](https://github.com/w3c-fedid/FedCM/issues/511) | 2 | [Add Account API](https://github.com/w3c-fedid/active-mode/issues/3) |
-| Issue 553: [Allowing IDPs to expose different account lists in different contexts](https://github.com/w3c-fedid/FedCM/issues/553) | 2 | [Account Labels API](https://github.com/w3c-fedid/FedCM/issues/553) |
+| Issue 553: [Allowing IDPs to expose different account lists in different contexts](https://github.com/w3c-fedid/FedCM/issues/553) | 2 | [Account Labels API](https://github.com/w3c-fedid/FedCM/pull/669) |
 | Issue 552: [Allow IDPs to use multiple config files within an eTLD+1](https://github.com/w3c-fedid/FedCM/issues/552) | 2 | [Multiple configURLs API](https://github.com/w3c-fedid/FedCM/pull/667) |
 | Issue 488: [Users may be confused after showing intent to sign in but the sign-in is failed](https://github.com/w3c-fedid/FedCM/issues/488) | 2? |  [Error API](https://github.com/w3c-fedid/FedCM/pull/498) |
 | Issue 319: [Allow multiple IDPs to be used](https://github.com/w3c-fedid/FedCM/issues/319) | 2 | [Multi-IdP API](https://github.com/w3c-fedid/multi-idp) |
