@@ -4,7 +4,7 @@ This is a tracking list of issues the WG labeled as critical open issues during 
 |------------------------------------------------------------------------------------------|:-----:|-------------------------| 
 | Issue 428: [Enforce CORS on the Identity Assertions endpoint](https://github.com/w3c-fedid/FedCM/issues/428) | 2 (merged) | See [PR 547](https://github.com/w3c-fedid/FedCM/pull/547) |
 | Issue 537: [Allow setting IDP login status from same-site subresources](https://github.com/w3c-fedid/FedCM/issues/537) | 2 (merged) | See [PR 538](https://github.com/w3c-fedid/FedCM/pull/538) |
-| Issue 442: [A not-yet logged in IDP has no route to success with this flow – Active Mode](https://github.com/w3c-fedid/FedCM/issues/442) | 2 | [Active Mode API](https://github.com/w3c-fedid/active-mode/blob/main/README.md) |
+| Issue 442: [A not-yet logged in IDP has no route to success with this flow – Active Mode](https://github.com/w3c-fedid/FedCM/issues/442) | 2 (merged) | [Active Mode API](https://github.com/w3c-fedid/active-mode/blob/main/README.md) |
 | Issue 555: [Allow IdPs to continue and finish the request in a popup window – Continuation API](https://github.com/w3c-fedid/FedCM/issues/555) | 2 (merged) | [Continuation API](https://github.com/w3c-fedid/custom-requests/issues/1) |
 | Issue 556: [Passing arbitrary parameters to the ID assertion endpoint](https://github.com/w3c-fedid/FedCM/issues/556) | 2 (merged) | [Params API](https://github.com/w3c-fedid/FedCM/pull/498) |
 | Issue 559: [Allow RPs to selectively request attributes of the user’s profile](https://github.com/w3c-fedid/FedCM/issues/559) | 2 | [Fields API](https://github.com/w3c-fedid/FedCM/pull/668) |
