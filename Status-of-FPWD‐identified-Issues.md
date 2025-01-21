@@ -20,6 +20,7 @@ This is a tracking list of issues the WG labeled as critical open issues during 
 | Issue 240: [Users can’t use IdPs outside of the ones enumerated by RPs](https://github.com/w3c-fedid/idp-registration/issues/2) | 1 | [IdP Registration API](https://github.com/w3c-fedid/idp-registration)|
 | Issue 441: [The IDP has to support additional infrastructure to support FedCM](https://github.com/w3c-fedid/FedCM/issues/441) | 1 | [Lightweight API](https://github.com/fedidcg/LightweightFedCM) |
 | Issue 317: [concerns about email in Accounts List](https://github.com/w3c-fedid/FedCM/issues/317) | 1? | Proposal to move to Stage 1 |
+| [Issue 677](https://github.com/w3c-fedid/FedCM/issues/677#issuecomment-2594192449) | 1 | [Delegation-oriented FedCM](https://github.com/w3c-fedid/delegation-oriented) |
 | Issue 320: [Why Sec-FedCM-CSRF and not Sec-Fetch-Mode](https://github.com/w3c-fedid/FedCM/issues/320) | 0 |  |
 | Issue 578: [Allow IdPs to return JSON objects rather than Strings back to RPs](https://github.com/w3c-fedid/FedCM/issues/578) | 0 |  |
 | Issue 585: [Allow IdP registration and RPs to match on a "type" – IdP Registration](https://github.com/w3c-fedid/FedCM/issues/585) | 0 |  |
