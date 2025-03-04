@@ -1,5 +1,8 @@
 This is a tracking list of issues the WG labeled as critical open issues during the FPWD process that must be formally addressed before publication of a Candidate Recommendation.
 
+Criteria for a feature to be in core: a second implementation that agrees with the design.
+All other features will be considered for an extension (which may be limited to one browser's implementation).
+
 | Issue                                                                                    | [Stage](https://github.com/w3c-fedid/Administration/blob/main/proposals-CG-WG.md) | Proposal | Core FedCM? |
 |------------------------------------------------------------------------------------------|:-----:|-------------------------|------|
 | Issue 428: [Enforce CORS on the Identity Assertions endpoint](https://github.com/w3c-fedid/FedCM/issues/428) | 2 (merged) | See [PR 547](https://github.com/w3c-fedid/FedCM/pull/547) | Yes |
