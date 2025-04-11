@@ -27,8 +27,8 @@ All other features will be considered for an extension (which may be limited to 
 | Issue 320: [Why Sec-FedCM-CSRF and not Sec-Fetch-Mode](https://github.com/w3c-fedid/FedCM/issues/320) | 0 | Closed as resolved | |
 | Issue 578: [Allow IdPs to return JSON objects rather than Strings back to RPs](https://github.com/w3c-fedid/FedCM/issues/578) | 0 |  | |
 | Issue 585: [Allow IdP registration and RPs to match on a "type" – IdP Registration](https://github.com/w3c-fedid/FedCM/issues/585) | 1 | [IdP Registration](https://github.com/w3c-fedid/idp-registration) | |
-| Issue 587: [Why must SameSite=none?](https://github.com/w3c-fedid/FedCM/issues/587) | 0 |  | |
-| Issue 599: [OAuth profile for FedCM](https://github.com/w3c-fedid/FedCM/issues/599) | 0 |  | |
+| Issue 587: [Why must SameSite=none?](https://github.com/w3c-fedid/FedCM/issues/587) | 0 | Keeping this on the CR blocker list | |
+| Issue 599: [OAuth profile for FedCM](https://github.com/w3c-fedid/FedCM/issues/599) | 0 | Not expected to be part of the spec; identifies gaps that would result in OAuth not being useful in a FedCM flow | |
 | Issue 609: [Spec says we send SameSite=Strict cookies](https://github.com/w3c-fedid/FedCM/issues/609) | 0 | Editorial change | |
 | Issue 616: [Once params are merged into the spec, deprecate the nonce parameter](https://github.com/w3c-fedid/FedCM/issues/616) | 0 | Mark this as deprecated to be removed later | |
 | Issue 618: [Support chained authentication flows before reducing heuristics and classifications/lists in navigational tracking mitigations](https://github.com/w3c-fedid/FedCM/issues/618) | 0 |  | |
