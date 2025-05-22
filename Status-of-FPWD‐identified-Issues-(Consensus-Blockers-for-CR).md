@@ -25,14 +25,14 @@ All other features will be considered for an extension (which may be limited to 
 | Issue 317: [concerns about email in Accounts List](https://github.com/w3c-fedid/FedCM/issues/317) | 1? | Proposal to move to Stage 1 | Yes |
 | Issue 677 [IdP Blindness: User Info VCs](https://github.com/w3c-fedid/delegation/issues/1) | 1 | [Delegation-oriented FedCM](https://github.com/w3c-fedid/delegation-oriented) | No |
 | Issue 320: [Why Sec-FedCM-CSRF and not Sec-Fetch-Mode](https://github.com/w3c-fedid/FedCM/issues/320) | 0 | Closed as resolved | |
-| Issue 578: [Allow IdPs to return JSON objects rather than Strings back to RPs](https://github.com/w3c-fedid/FedCM/issues/578) | 0 |  | |
-| Issue 585: [Allow IdP registration and RPs to match on a "type" – IdP Registration](https://github.com/w3c-fedid/FedCM/issues/585) | 1 | [IdP Registration](https://github.com/w3c-fedid/idp-registration) | |
-| Issue 587: [Why must SameSite=none?](https://github.com/w3c-fedid/FedCM/issues/587) | 0 | Keeping this on the CR blocker list | |
-| Issue 599: [OAuth profile for FedCM](https://github.com/w3c-fedid/FedCM/issues/599) | 0 | Not expected to be part of the spec; identifies gaps that would result in OAuth not being useful in a FedCM flow | |
-| Issue 609: [Spec says we send SameSite=Strict cookies](https://github.com/w3c-fedid/FedCM/issues/609) | 0 | Editorial change | |
-| Issue 616: [Once params are merged into the spec, deprecate the nonce parameter](https://github.com/w3c-fedid/FedCM/issues/616) | 0 | Mark this as deprecated to be removed later | |
+| Issue 578: [Allow IdPs to return JSON objects rather than Strings back to RPs](https://github.com/w3c-fedid/FedCM/issues/578) | 0 |  | Yes |
+| Issue 585: [Allow IdP registration and RPs to match on a "type" – IdP Registration](https://github.com/w3c-fedid/FedCM/issues/585) | 1 | [IdP Registration](https://github.com/w3c-fedid/idp-registration) | Yes |
+| Issue 587: [Why must SameSite=none?](https://github.com/w3c-fedid/FedCM/issues/587) | 0 | Keeping this on the CR blocker list | Yes |
+| Issue 599: [OAuth profile for FedCM](https://github.com/w3c-fedid/FedCM/issues/599) | 0 | Not expected to be part of the spec; identifies gaps that would result in OAuth not being useful in a FedCM flow | No |
+| Issue 609: [Spec says we send SameSite=Strict cookies](https://github.com/w3c-fedid/FedCM/issues/609) | 0 | Closed | Yes |
+| Issue 616: [Once params are merged into the spec, deprecate the nonce parameter](https://github.com/w3c-fedid/FedCM/issues/616) | 0 | Mark this as deprecated to be removed later | Yes |
 | Issue 618: [Support chained authentication flows before reducing heuristics and classifications/lists in navigational tracking mitigations](https://github.com/w3c-fedid/FedCM/issues/618) | 0 |  | |
-| Issue 620: [Make it easier to deploy this at the eTLD+1 for registered IdPs](https://github.com/w3c-fedid/FedCM/issues/620) | 1 | [IdP Registration](https://github.com/w3c-fedid/idp-registration) | |
+| Issue 620: [Make it easier to deploy this at the eTLD+1 for registered IdPs](https://github.com/w3c-fedid/FedCM/issues/620) | 1 | [IdP Registration](https://github.com/w3c-fedid/idp-registration) | Yes |
 | Issue 625: [Returning accounts go first in getUserInfo](https://github.com/w3c-fedid/FedCM/issues/625) | 0 |  | |
-| Issue 626: [PP/TOS requirements are different from auto reauthentication](https://github.com/w3c-fedid/FedCM/issues/626) | 0 | [Closed](https://github.com/w3c-fedid/FedCM/pull/526) | |
+| Issue 626: [PP/TOS requirements are different from auto reauthentication](https://github.com/w3c-fedid/FedCM/issues/626) | 0 | [Closed](https://github.com/w3c-fedid/FedCM/pull/526) | Yes |
 | Issue 627: [Add webdriver command to open PP/TOS](https://github.com/w3c-fedid/FedCM/issues/627) | 0 | This will be handled in an extension | No |
