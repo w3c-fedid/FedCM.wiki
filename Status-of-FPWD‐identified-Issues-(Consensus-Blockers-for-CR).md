@@ -11,7 +11,6 @@ All other features will be considered for an extension (which may be limited to 
 | Issue 467: [Use cases for Cross-Site Cookie Access through Storage Access API after FedCM grant? – SAA Auto-grant](https://github.com/w3c-fedid/FedCM/issues/467) | 2 ([merged into the SAA spec](https://github.com/privacycg/storage-access/pull/206)) | [Storage Access API Auto-grant](https://github.com/explainers-by-googlers/storage-access-for-fedcm) | Yes | 
 | Issue 488: [Users may be confused after showing intent to sign in but the sign-in is failed](https://github.com/w3c-fedid/FedCM/issues/488) | 2? |  [Error API](https://github.com/w3c-fedid/FedCM/pull/498) | *TBD* |
 | Issue 511: [Allow signing in to additional account(s)](https://github.com/w3c-fedid/FedCM/issues/511) | 2 | [Add Account API](https://github.com/w3c-fedid/active-mode/issues/3) | Yes |
-| Issue 552: [Allow IDPs to use multiple config files within an eTLD+1](https://github.com/w3c-fedid/FedCM/issues/552) | 2 (merged) | [Multiple configURLs API](https://github.com/w3c-fedid/FedCM/pull/667) | Yes | 
 | Issue 553: [Allowing IDPs to expose different account lists in different contexts](https://github.com/w3c-fedid/FedCM/issues/553) | 2 | [Account Labels API](https://github.com/w3c-fedid/FedCM/pull/669) | Yes |
 | Issue 578: [Allow IdPs to return JSON objects rather than Strings back to RPs](https://github.com/w3c-fedid/FedCM/issues/578) | 0 |  | Yes |
 | Issue 585: [Allow IdP registration and RPs to match on a "type" – IdP Registration](https://github.com/w3c-fedid/FedCM/issues/585) | 1 | [IdP Registration](https://github.com/w3c-fedid/idp-registration) | Yes |
@@ -29,6 +28,7 @@ All other features will be considered for an extension (which may be limited to 
 | Issue 428: [Enforce CORS on the Identity Assertions endpoint](https://github.com/w3c-fedid/FedCM/issues/428) | 2 (merged) | See [PR 547](https://github.com/w3c-fedid/FedCM/pull/547) | Yes |
 | Issue 442: [A not-yet logged in IDP has no route to success with this flow – Active Mode](https://github.com/w3c-fedid/FedCM/issues/442) | 2 (merged) | [Active Mode API](https://github.com/w3c-fedid/active-mode/blob/main/README.md) | Yes |
 | Issue 537: [Allow setting IDP login status from same-site subresources](https://github.com/w3c-fedid/FedCM/issues/537) | 2 (merged) | See [PR 538](https://github.com/w3c-fedid/FedCM/pull/538) | Yes |
+| Issue 552: [Allow IDPs to use multiple config files within an eTLD+1](https://github.com/w3c-fedid/FedCM/issues/552) | 2 (merged) | [Multiple configURLs API](https://github.com/w3c-fedid/FedCM/pull/667) | Yes | 
 | Issue 555: [Allow IdPs to continue and finish the request in a popup window – Continuation API](https://github.com/w3c-fedid/FedCM/issues/555) | 2 (merged) | [Continuation API](https://github.com/w3c-fedid/custom-requests/issues/1) | Yes |
 | Issue 556: [Passing arbitrary parameters to the ID assertion endpoint](https://github.com/w3c-fedid/FedCM/issues/556) | 2 (merged) | [Params API](https://github.com/w3c-fedid/FedCM/pull/498) | Yes |
 | Issue 609: [Spec says we send SameSite=Strict cookies](https://github.com/w3c-fedid/FedCM/issues/609) | 0 | Closed | Yes |
