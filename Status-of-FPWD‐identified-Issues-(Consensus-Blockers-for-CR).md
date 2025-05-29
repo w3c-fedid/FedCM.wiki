@@ -16,7 +16,7 @@ All other features will be considered for an extension (which may be limited to 
 | Issue 616: [Once params are merged into the spec, deprecate the nonce parameter](https://github.com/w3c-fedid/FedCM/issues/616) | 0 | Mark this as deprecated to be removed later | Yes |
 | Issue 618: [Support chained authentication flows before reducing heuristics and classifications/lists in navigational tracking mitigations](https://github.com/w3c-fedid/FedCM/issues/618) | 0 |  | Yes |
 | Issue 620: [Make it easier to deploy this at the eTLD+1 for registered IdPs](https://github.com/w3c-fedid/FedCM/issues/620) | 1 | [IdP Registration](https://github.com/w3c-fedid/idp-registration) | Yes |
-| Issue 729: globalObjects should be the top level window, rather than the cross site iframe when Permissions Policy is used | 0 | potential security issue? | |
+| Issue 729: [globalObjects should be the top level window, rather than the cross site iframe when Permissions Policy is used](https://github.com/w3c-fedid/FedCM/issues/729) | 0 | potential security issue? | |
 
 
 # Issues that are closed/merged
