@@ -8,7 +8,6 @@ All other features will be considered for an extension (which may be limited to 
 | Issue 319: [Allow multiple IDPs to be used](https://github.com/w3c-fedid/FedCM/issues/319) | 2 | [Multi-IdP API](https://github.com/w3c-fedid/multi-idp) [issue 5](https://github.com/w3c-fedid/multi-idp/issues/5)| Yes | 
 | Issue 578: [Allow IdPs to return JSON objects rather than Strings back to RPs](https://github.com/w3c-fedid/FedCM/issues/578) | 0 | awaiting proposal | Yes |
 | Issue 585: [Allow IdP registration and RPs to match on a "type" – IdP Registration](https://github.com/w3c-fedid/FedCM/issues/585) | 1 | [IdP Registration](https://github.com/w3c-fedid/idp-registration) | Yes |
-| Issue 700: [Tracking through IDP with individualized account and client_metadata endpoints](https://github.com/w3c-fedid/FedCM/issues/700) | | | Yes|
 | Issue 587: [Why must SameSite=none?](https://github.com/w3c-fedid/FedCM/issues/587) | 0 | awaiting security discussion | Yes |
 | Issue 616: [Once params are merged into the spec, deprecate the nonce parameter](https://github.com/w3c-fedid/FedCM/issues/616) | 0 | Mark this as deprecated to be removed later -- awaiting PR | Yes |
 | Issue 618: [Support chained authentication flows before reducing heuristics and classifications/lists in navigational tracking mitigations](https://github.com/w3c-fedid/FedCM/issues/618) | 0 |  | Yes |
@@ -20,6 +19,7 @@ All other features will be considered for an extension (which may be limited to 
 
 | Issue                                                                                    | [Stage](https://github.com/w3c-fedid/Administration/blob/main/proposals-CG-WG.md) | Proposal | Core FedCM? |
 |------------------------------------------------------------------------------------------|:-----:|-------------------------|------|
+| Issue 700: [Tracking through IDP with individualized account and client_metadata endpoints](https://github.com/w3c-fedid/FedCM/issues/700) | | [closed as completed] | Yes|
 | Issue 317: [concerns about email in Accounts List](https://github.com/w3c-fedid/FedCM/issues/317) | 1? | [closed as completed](https://github.com/w3c-fedid/FedCM/issues/317) 11 July | Yes |
 | Issue 511: [Allow signing in to additional account(s)](https://github.com/w3c-fedid/FedCM/issues/511) | 2 | [Add Account API](https://github.com/w3c-fedid/active-mode/issues/3) | Yes |
 | Issue 488: [Users may be confused after showing intent to sign in but the sign-in is failed](https://github.com/w3c-fedid/FedCM/issues/488) | 2? |  [Error API](https://github.com/w3c-fedid/FedCM/pull/498) | *TBD* |
