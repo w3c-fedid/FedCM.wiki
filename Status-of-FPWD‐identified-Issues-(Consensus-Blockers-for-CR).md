@@ -6,7 +6,6 @@ All other features will be considered for an extension (which may be limited to 
 | Issue                                                                                    | [Stage](https://github.com/w3c-fedid/Administration/blob/main/proposals-CG-WG.md) | Proposal | Core FedCM? |
 |------------------------------------------------------------------------------------------|:-----:|-------------------------|------|
 | Issue 319: [Allow multiple IDPs to be used](https://github.com/w3c-fedid/FedCM/issues/319) | 2 | [Multi-IdP API](https://github.com/w3c-fedid/multi-idp) [issue 5](https://github.com/w3c-fedid/multi-idp/issues/5)| Yes | 
-| Issue 578: [Allow IdPs to return JSON objects rather than Strings back to RPs](https://github.com/w3c-fedid/FedCM/issues/578) | 0 | awaiting proposal | Yes |
 | Issue 585: [Allow IdP registration and RPs to match on a "type" – IdP Registration](https://github.com/w3c-fedid/FedCM/issues/585) | 1 | [IdP Registration](https://github.com/w3c-fedid/idp-registration) | Yes |
 | Issue 587: [Why must SameSite=none?](https://github.com/w3c-fedid/FedCM/issues/587) | 0 | awaiting security discussion | Yes |
 | Issue 618: [Support chained authentication flows before reducing heuristics and classifications/lists in navigational tracking mitigations](https://github.com/w3c-fedid/FedCM/issues/618) | 0 |  | Yes |
@@ -30,6 +29,7 @@ All other features will be considered for an extension (which may be limited to 
 | Issue 553: [Allowing IDPs to expose different account lists in different contexts](https://github.com/w3c-fedid/FedCM/issues/553) | 2 | [Account Labels API](https://github.com/w3c-fedid/FedCM/pull/669) | Yes |
 | Issue 555: [Allow IdPs to continue and finish the request in a popup window – Continuation API](https://github.com/w3c-fedid/FedCM/issues/555) | 2 (merged) | [Continuation API](https://github.com/w3c-fedid/custom-requests/issues/1) | Yes |
 | Issue 556: [Passing arbitrary parameters to the ID assertion endpoint](https://github.com/w3c-fedid/FedCM/issues/556) | 2 (merged) | [Params API](https://github.com/w3c-fedid/FedCM/pull/498) | Yes |
+| Issue 578: [Allow IdPs to return JSON objects rather than Strings back to RPs](https://github.com/w3c-fedid/FedCM/issues/578) | [Fixed and merged with PR 771](https://github.com/w3c-fedid/FedCM/pull/771)| awaiting proposal | Yes |
 | Issue 609: [Spec says we send SameSite=Strict cookies](https://github.com/w3c-fedid/FedCM/issues/609) | 0 | Closed | Yes |
 | Issue 616: [Once params are merged into the spec, deprecate the nonce parameter](https://github.com/w3c-fedid/FedCM/issues/616) | 0 | Mark this as deprecated to be removed later -- closed with <https://github.com/w3c-fedid/FedCM/pull/768> | Yes |
 | Issue 626: [PP/TOS requirements are different from auto reauthentication](https://github.com/w3c-fedid/FedCM/issues/626) | 0 | [Closed](https://github.com/w3c-fedid/FedCM/pull/526) | Yes |
