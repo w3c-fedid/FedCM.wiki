@@ -5,7 +5,6 @@ All other features will be considered for an extension (which may be limited to 
 
 | Issue                                                                                    | [Stage](https://github.com/w3c-fedid/Administration/blob/main/proposals-CG-WG.md) | Proposal | Core FedCM? |
 |------------------------------------------------------------------------------------------|:-----:|-------------------------|------|
-| Issue 319: [Allow multiple IDPs to be used](https://github.com/w3c-fedid/FedCM/issues/319) | 2 | [Multi-IdP API](https://github.com/w3c-fedid/multi-idp) [issue 5](https://github.com/w3c-fedid/multi-idp/issues/5)| Yes | 
 | Issue 585: [Allow IdP registration and RPs to match on a "type" – IdP Registration](https://github.com/w3c-fedid/FedCM/issues/585) | 1 | [IdP Registration](https://github.com/w3c-fedid/idp-registration) | Yes |
 | Issue 587: [Why must SameSite=none?](https://github.com/w3c-fedid/FedCM/issues/587) | 0 | awaiting security discussion | Yes |
 | Issue 618: [Support chained authentication flows before reducing heuristics and classifications/lists in navigational tracking mitigations](https://github.com/w3c-fedid/FedCM/issues/618) | 0 |  | Yes |
@@ -40,6 +39,7 @@ All other features will be considered for an extension (which may be limited to 
 
 | Issue                                                                                    | [Stage](https://github.com/w3c-fedid/Administration/blob/main/proposals-CG-WG.md) | Proposal | Core FedCM? |
 |------------------------------------------------------------------------------------------|:-----:|-------------------------|------|
+| Issue 319: [Allow multiple IDPs to be used](https://github.com/w3c-fedid/FedCM/issues/319) | 2 | [Multi-IdP API](https://github.com/w3c-fedid/multi-idp) [issue 5](https://github.com/w3c-fedid/multi-idp/issues/5)| Yes | 
 | Issue 407: [[Context API] - Authz / relation to ability to specify scope](https://github.com/w3c-fedid/FedCM/issues/407) | 2? | proposed non-CR blocking | Yes |
 | Issue 559: [Allow RPs to selectively request attributes of the user’s profile](https://github.com/w3c-fedid/FedCM/issues/559) | 2 | [Fields API](https://github.com/w3c-fedid/FedCM/pull/668) | No |
 | Issue 517: [Allow user agents to use "Connected Accounts Set" with flexibility](https://github.com/w3c-fedid/FedCM/issues/517) | 2? | [3PC Relaxation](https://github.com/w3c-fedid/FedCM/pull/523) | No | 
