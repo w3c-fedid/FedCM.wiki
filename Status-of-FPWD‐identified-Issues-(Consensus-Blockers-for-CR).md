@@ -7,7 +7,6 @@ All other features will be considered for an extension (which may be limited to 
 |------------------------------------------------------------------------------------------|:-----:|-------------------------|------|
 | Issue 585: [Allow IdP registration and RPs to match on a "type" – IdP Registration](https://github.com/w3c-fedid/FedCM/issues/585) | 1 | [IdP Registration](https://github.com/w3c-fedid/idp-registration) | Yes |
 | Issue 587: [Why must SameSite=none?](https://github.com/w3c-fedid/FedCM/issues/587) | 0 | awaiting security discussion | Yes |
-| Issue 618: [Support chained authentication flows before reducing heuristics and classifications/lists in navigational tracking mitigations](https://github.com/w3c-fedid/FedCM/issues/618) | 0 |  | Yes |
 | Issue 620: [Make it easier to deploy this at the eTLD+1 for registered IdPs](https://github.com/w3c-fedid/FedCM/issues/620) | 1 | [IdP Registration](https://github.com/w3c-fedid/idp-registration) | Yes |
 | Issue 729: [globalObjects should be the top level window, rather than the cross site iframe when Permissions Policy is used](https://github.com/w3c-fedid/FedCM/issues/729) | 0 | potential security issue? | |
 
@@ -31,6 +30,7 @@ All other features will be considered for an extension (which may be limited to 
 | Issue 578: [Allow IdPs to return JSON objects rather than Strings back to RPs](https://github.com/w3c-fedid/FedCM/issues/578) | [Fixed and merged with PR 771](https://github.com/w3c-fedid/FedCM/pull/771)| awaiting proposal | Yes |
 | Issue 609: [Spec says we send SameSite=Strict cookies](https://github.com/w3c-fedid/FedCM/issues/609) | 0 | Closed | Yes |
 | Issue 616: [Once params are merged into the spec, deprecate the nonce parameter](https://github.com/w3c-fedid/FedCM/issues/616) | 0 | Mark this as deprecated to be removed later -- closed with <https://github.com/w3c-fedid/FedCM/pull/768> | Yes |
+| Issue 618: [Support chained authentication flows before reducing heuristics and classifications/lists in navigational tracking mitigations](https://github.com/w3c-fedid/FedCM/issues/618) | 0 | Closed as not planned | Yes |
 | Issue 626: [PP/TOS requirements are different from auto reauthentication](https://github.com/w3c-fedid/FedCM/issues/626) | 0 | [Closed](https://github.com/w3c-fedid/FedCM/pull/526) | Yes |
 | Issue 700: [Tracking through IDP with individualized account and client_metadata endpoints](https://github.com/w3c-fedid/FedCM/issues/700) | | [closed as completed] | Yes|
 
