@@ -41,7 +41,7 @@ All other features will be considered for an extension (which may be limited to 
 |------------------------------------------------------------------------------------------|:-----:|-------------------------|------|
 | Issue 319: [Allow multiple IDPs to be used](https://github.com/w3c-fedid/FedCM/issues/319) | 2 | [Multi-IdP API](https://github.com/w3c-fedid/multi-idp) [issue 5](https://github.com/w3c-fedid/multi-idp/issues/5)| Yes | 
 | Issue 407: [[Context API] - Authz / relation to ability to specify scope](https://github.com/w3c-fedid/FedCM/issues/407) | 2? | proposed non-CR blocking | Yes |
-| Issue 559: [Allow RPs to selectively request attributes of the user’s profile](https://github.com/w3c-fedid/FedCM/issues/559) | 2 | [Fields API](https://github.com/w3c-fedid/FedCM/pull/668) | No |
+| Issue 559: [Allow RPs to selectively request attributes of the user’s profile](https://github.com/w3c-fedid/FedCM/issues/559) | (now merged as part of FedCM) | [Fields API](https://github.com/w3c-fedid/FedCM/pull/668) | No |
 | Issue 517: [Allow user agents to use "Connected Accounts Set" with flexibility](https://github.com/w3c-fedid/FedCM/issues/517) | 2? | [3PC Relaxation](https://github.com/w3c-fedid/FedCM/pull/523) | No | 
 | Issue 352: [Share performance measurement with IDP](https://github.com/w3c-fedid/FedCM/issues/352) | 2? | [Metrics API](https://github.com/w3c-fedid/FedCM/issues/352#issue-1386737182) | No | 
 | Issue 240: [Users can’t use IdPs outside of the ones enumerated by RPs](https://github.com/w3c-fedid/idp-registration/issues/2) | 1 | [IdP Registration API](https://github.com/w3c-fedid/idp-registration)| No | 
