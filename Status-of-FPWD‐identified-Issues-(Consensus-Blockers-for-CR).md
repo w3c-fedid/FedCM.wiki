@@ -16,7 +16,7 @@ All other features will be considered for an extension (which may be limited to 
 | Issue                                                                                    | [Stage](https://github.com/w3c-fedid/Administration/blob/main/proposals-CG-WG.md) | Proposal | Core FedCM? |
 |------------------------------------------------------------------------------------------|:-----:|-------------------------|------|
 | Issue 317: [concerns about email in Accounts List](https://github.com/w3c-fedid/FedCM/issues/317) | 1? | [closed as completed](https://github.com/w3c-fedid/FedCM/issues/317) 11 July | Yes |
-| Issue 511: [Allow signing in to additional account(s)](https://github.com/w3c-fedid/FedCM/issues/511) | 2 | [Add Account API](https://github.com/w3c-fedid/active-mode/issues/3) | Yes |
+| Issue 511: [Allow signing in to additional account(s)](https://github.com/w3c-fedid/FedCM/issues/511) | 2 (merged) | [Add Account API](https://github.com/w3c-fedid/active-mode/issues/3) | Yes |
 | Issue 488: [Users may be confused after showing intent to sign in but the sign-in is failed](https://github.com/w3c-fedid/FedCM/issues/488) | 2 (merged) |  [Error API](https://github.com/w3c-fedid/FedCM/pull/498) | *TBD* |
 | Issue 320: [Why Sec-FedCM-CSRF and not Sec-Fetch-Mode](https://github.com/w3c-fedid/FedCM/issues/320) | 0 | Closed as resolved | |
 | Issue 428: [Enforce CORS on the Identity Assertions endpoint](https://github.com/w3c-fedid/FedCM/issues/428) | 2 (merged) | See [PR 547](https://github.com/w3c-fedid/FedCM/pull/547) | Yes |
