@@ -11,7 +11,8 @@ This page contains a non-exhaustive list of Identity Providers implementing FedC
 | indiatimes |   [https://indiatimes.com](https://indiatimes.com/.well-known/web-identity)  | | 
 | amedia     |   [https://amedia.no](https://amedia.no/.well-known/web-identity)            | | 
 | Liquid     |   [https://fedcm-server.liquid.surf](https://fedcm-server.liquid.surf/.well-known/web-identity)| [thhck](https://github.com/thhck) |
+| shopify | [https://shop.app](https://shop.app/.well-known/web-identity) | |
 
 
-Other IdPs are supposedly FedCM compatible, but I was not able to reach their `well-known/web-identity` endpoint : shopify.com , amedia.no , mobage ( mbja.jp ) 
+Other IdPs are supposedly FedCM compatible, but I was not able to reach their `well-known/web-identity` endpoint :  amedia.no , mobage ( mbja.jp ) 
 
