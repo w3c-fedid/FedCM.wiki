@@ -3,13 +3,15 @@ This page contain a non-exaustive list of Identity Providers implementing FedCM
 
 | Organisation | IdP URL |  Maintainer  | 
 |--|--|--|
-| gmx        |   [https://gmx.de](https://gmx.de)                  | | 
-| web.de     |   [https://web.de](https://web.de)                  | | 
-| google     |   [https://google.com](https://google.com)          | | 
-| seznam     |   [https://seznam.cz](https://seznam.cz)            | | 
-| substack   |   [https://substack.com](https://substack.com)      | | 
-| shopify    |   [https://shopify.com](https://shopify.com)        | | 
-| indiatimes |   [https://indiatimes.com](https://indiatimes.com)  | | 
-| amedia     |   [https://amedia.no](https://amedia.no)            | | 
-| Liquid     |   [https://fedcm-server.liquid.surf](https://fedcm-server.liquid.surf)| [thhck](https://github.com/thhck) |
+| gmx        |   [https://gmx.de](https://gmx.de/.well-known/web-identity)                  | | 
+| web.de     |   [https://web.de](https://web.de/.well-known/web-identity)                  | | 
+| google     |   [https://google.com](https://google.com/.well-known/web-identity)          | | 
+| seznam     |   [https://szn.cz](https://seznam.cz/.well-known/web-identity)               | | 
+| substack   |   [https://substack.com](https://substack.com/.well-known/web-identity)      | | 
+| indiatimes |   [https://indiatimes.com](https://indiatimes.com/.well-known/web-identity)  | | 
+| amedia     |   [https://amedia.no](https://amedia.no/.well-known/web-identity)            | | 
+| Liquid     |   [https://fedcm-server.liquid.surf](https://fedcm-server.liquid.surf/.well-known/web-identity)| [thhck](https://github.com/thhck) |
+
+
+Other IdP are supposely FedCM compatible, but I was not able to reach their `well-known/web-identity` endpoint : shopify.com , amedia.no , mobage ( mbja.jp ) 
 
