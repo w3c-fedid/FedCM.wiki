@@ -9,6 +9,7 @@ All other features will be considered for an extension (which may be limited to 
 | Issue 587: [Why must SameSite=none?](https://github.com/w3c-fedid/FedCM/issues/587) | 0 | awaiting security discussion | Yes |
 | Issue 620: [Make it easier to deploy this at the eTLD+1 for registered IdPs](https://github.com/w3c-fedid/FedCM/issues/620) | 1 | [IdP Registration](https://github.com/w3c-fedid/idp-registration) | Yes |
 | Issue 729: [globalObjects should be the top level window, rather than the cross site iframe when Permissions Policy is used](https://github.com/w3c-fedid/FedCM/issues/729) | 0 | potential security issue? | |
+| Issue 240: [Users can’t use IdPs outside of the ones enumerated by RPs](https://github.com/w3c-fedid/idp-registration/issues/2) | 1 | [IdP Registration API](https://github.com/w3c-fedid/idp-registration)| No | 
 
 
 # Issues that are closed/merged
@@ -44,7 +45,6 @@ All other features will be considered for an extension (which may be limited to 
 | Issue 559: [Allow RPs to selectively request attributes of the user’s profile](https://github.com/w3c-fedid/FedCM/issues/559) | (now merged as part of FedCM) | [Fields API](https://github.com/w3c-fedid/FedCM/pull/668) | No |
 | Issue 517: [Allow user agents to use "Connected Accounts Set" with flexibility](https://github.com/w3c-fedid/FedCM/issues/517) | 2? | [3PC Relaxation](https://github.com/w3c-fedid/FedCM/pull/523) | No | 
 | Issue 352: [Share performance measurement with IDP](https://github.com/w3c-fedid/FedCM/issues/352) | 2? | [Metrics API](https://github.com/w3c-fedid/FedCM/issues/352#issue-1386737182) | No | 
-| Issue 240: [Users can’t use IdPs outside of the ones enumerated by RPs](https://github.com/w3c-fedid/idp-registration/issues/2) | 1 | [IdP Registration API](https://github.com/w3c-fedid/idp-registration)| No | 
 | Issue 441: [The IDP has to support additional infrastructure to support FedCM](https://github.com/w3c-fedid/FedCM/issues/441) | 1 | [Lightweight API](https://github.com/fedidcg/LightweightFedCM) | No :-( |
 | Issue 677 [IdP Blindness: User Info VCs](https://github.com/w3c-fedid/delegation/issues/1) | 1 | [Delegation-oriented FedCM](https://github.com/w3c-fedid/delegation-oriented) | No |
 | Issue 599: [OAuth profile for FedCM](https://github.com/w3c-fedid/FedCM/issues/599) | 0 | Not expected to be part of the spec; identifies gaps that would result in OAuth not being useful in a FedCM flow | No |
